@@ -1,11 +1,13 @@
 # 🚀 About Me
-🚗 I’m currently working as a **Software Engineer Intern** at **Rivian** in Vancouver, building scalable **full-stack web applications**.<br>
+🎓 CS student at **UBC**, building full-stack and backend systems.<br>
 
-🎬 Previously, I worked at **Disney (ILM)** as a **Software Engineer Intern**, where I developed **full-stack web applications**.<br>
+🚗 Previously a **Software Engineer Intern** at **Rivian** (12 months), where I helped rebuild **rivian.com/account** for 428K monthly users and led performance work on the dashboard.<br>
 
-🎯 I’m passionate about creating **seamless, user-focused experiences** and continuously improving my **problem-solving skills**.<br>
+🎬 Before that, a **Software Engineer Intern** at **Disney**, building async caching microservices and React tools for VFX artists.<br>
 
-🎸 Fun fact: When I'm not coding, I enjoy playing **fingerstyle guitar**.
+🛠️ Currently building tools for **UBC UX Hub**.<br>
+
+🎸 Fun fact: When I'm not coding, I enjoy playing **fingerstyle guitar** and bouldering.
 
 ## 💻 Tech Stack
 ### 🧠 Languages
